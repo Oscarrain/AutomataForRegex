@@ -1,0 +1,4 @@
+{
+  "name": "AutomataForRegex",
+  "install": "cmake -S lab1/cpp/src -B lab1/cpp/build -DCMAKE_BUILD_TYPE=Release -DCMAKE_C_COMPILER=gcc -DCMAKE_CXX_COMPILER=g++ && cmake --build lab1/cpp/build -j"
+}
